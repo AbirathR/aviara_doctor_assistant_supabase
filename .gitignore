@@ -1,0 +1,10 @@
+
+# env files
+.env
+.env.*
+*.env
+
+# env files
+.env
+.env.*
+*.env
